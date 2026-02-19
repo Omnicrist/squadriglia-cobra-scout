@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordinamento - Tu Scegli</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Ordina la Pattuglia</h1>
+        <a href="../index.html" class="back-btn">← Menu</a>
+    </div>
+
+    <div class="container">
+        <div class="story">
+            <p>Gli scout devono mettersi in fila dal più basso al più alto.
+            Clicca sempre la barra <strong>più bassa tra quelle blu</strong>.
+            Quella scelta si sposterà automaticamente al posto giusto!</p>
+        </div>
+
+        <div class="game-stats">
+            <div class="stat">
+                <div class="stat-label">Sistemati</div>
+                <div class="stat-value" id="sorted-count">0 / 8</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Errori</div>
+                <div class="stat-value" id="mistakes">0</div>
+            </div>
+        </div>
+
+        <div class="bars-container" id="bars"></div>
+
+        <div class="button-row">
+            <button onclick="reset()">Nuovi Scout</button>
+        </div>
+
+        <div class="feedback" id="feedback"></div>
+    </div>
+
+    <script src="../js/sorting-scout.js"></script>
+</body>
+</html>

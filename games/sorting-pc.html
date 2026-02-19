@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordinamento - Il Computer</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Il Computer Ordina</h1>
+        <a href="../index.html" class="back-btn">← Menu</a>
+    </div>
+
+    <div class="container">
+        <div class="story">
+            <p>Guarda come fa il computer. L'obiettivo è lo stesso: cerca sempre il piu basso tra quelli
+                rimasti, poi lo sposta al posto giusto. quello che cambia è il <strong>modo</strong>!
+            </p>
+        </div>
+
+        <div class="game-stats">
+            <div class="stat">
+                <div class="stat-label">Passo</div>
+                <div class="stat-value" id="step-num">-</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Confronti</div>
+                <div class="stat-value" id="comparisons">0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Scambi</div>
+                <div class="stat-value" id="swaps">0</div>
+            </div>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-box" style="background:#667eea;"></div>
+                <span>Da ordinare</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-box" style="background:#ffc107;"></div>
+                <span>Sto guardando</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-box" style="background:#dc3545;"></div>
+                <span>Il piu basso trovato</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-box" style="background:#28a745;"></div>
+                <span>Gia ordinato</span>
+            </div>
+        </div>
+
+        <div class="bars-container" id="bars"></div>
+
+        <div class="pc-message" id="pc-message"></div>
+
+        <div class="button-row">
+            <button onclick="startSort()" id="start-btn">Inizia</button>
+            <button onclick="reset()" class="btn-gray">Nuovi Scout</button>
+            <label style="display:flex; align-items:center; gap:8px; margin:5px;">
+                Lentezza: <input type="range" id="speed" min="0" max="2000" value="1000" style="width:110px;">
+            </label>
+        </div>
+
+        <div class="feedback" id="feedback"></div>
+    </div>
+
+    <script src="../js/sorting-pc.js"></script>
+</body>
+</html>

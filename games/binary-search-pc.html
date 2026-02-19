@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricerca Binaria - Il PC Indovina</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Il Computer Indovina</h1>
+        <a href="../index.html" class="back-btn">← Menu</a>
+    </div>
+
+    <div class="container">
+        <div class="story">
+            <p>Pensa a un numero tra 1 e 100 e <strong>non dirmelo</strong>. Rispondi alle mie domande
+            con "Piu piccolo", "Esatto" o "Piu grande" e indovinerò sempre in meno di
+            <strong>7 tentativi</strong>!</p>
+        </div>
+
+        <div class="game-stats">
+            <div class="stat">
+                <div class="stat-label">Tentativo n.</div>
+                <div class="stat-value" id="attempt-num">-</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Cerco tra</div>
+                <div class="stat-value" id="range-text">1 - 100</div>
+            </div>
+        </div>
+
+        <!-- Barra visuale della ricerca -->
+        <div class="number-line">
+            <div class="number-line-range" id="nl-range"></div>
+            <div class="number-line-guess" id="nl-guess"></div>
+            <div class="number-line-end-labels">
+                <span>1</span><span>50</span><span>100</span>
+            </div>
+        </div>
+
+        <!-- Risposta del PC -->
+        <div class="pc-bubble" id="pc-bubble" style="display:none;">
+            <div class="pc-thinking" id="pc-thinking"></div>
+            <div class="pc-guess-display">
+                Il mio numero è: <span id="pc-guess">-</span>
+            </div>
+        </div>
+
+        <!-- Pulsanti risposta -->
+        <div class="button-row" id="answer-buttons" style="display:none;">
+            <button onclick="answer('lower')"   class="btn-blue">Piu piccolo</button>
+            <button onclick="answer('correct')" class="btn-green">Esatto!</button>
+            <button onclick="answer('higher')"  class="btn-orange">Piu grande</button>
+        </div>
+
+        <!-- Pulsante start -->
+        <div class="button-row" id="start-row">
+            <button onclick="startGame()" class="btn-green">Ho pensato un numero, inizia!</button>
+        </div>
+
+        <!-- Pulsante reset -->
+        <div class="button-row" id="reset-row" style="display:none;">
+            <button onclick="reset()" class="btn-gray">Gioca ancora</button>
+        </div>
+
+        <div class="feedback" id="feedback"></div>
+    </div>
+
+    <script src="../js/binary-search-pc.js"></script>
+</body>
+</html>

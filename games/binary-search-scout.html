@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricerca Binaria - Tu Indovini</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>La Sfida delle Buche</h1>
+        <a href="../index.html" class="back-btn">← Menu</a>
+    </div>
+
+    <div class="container">
+        <div class="story">
+            <p>Un capo scout ha percorso in auto una strada con <strong>100 buche</strong>, dalla più piccola alla più grande.
+            Ne ha colpita una! Riesci a indovinare quale in soli <strong>7 tentativi</strong>?</p>
+        </div>
+
+        <div class="game-stats">
+            <div class="stat">
+                <div class="stat-label">Tentativi rimasti</div>
+                <div class="stat-value" id="attempts-left">7</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Cerca tra</div>
+                <div class="stat-value" id="range-text">1 - 100</div>
+            </div>
+        </div>
+
+        <label for="guess"><strong>Quale buca? (1 - 100)</strong></label>
+        <input type="number" id="guess" min="1" max="100" placeholder="Inserisci un numero...">
+
+        <div class="button-row">
+            <button onclick="checkGuess()">Controlla</button>
+            <button onclick="reset()" class="btn-gray">Ricomincia</button>
+        </div>
+
+        <div class="feedback" id="feedback"></div>
+    </div>
+
+    <script src="../js/binary-search-scout.js"></script>
+</body>
+</html>
